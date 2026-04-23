@@ -1,0 +1,86 @@
+# shortcuts
+*.lnk
+*.url
+
+# Windows/Thumbnails
+._*
+Thumbs.db
+ehthumbs.db
+.Bridge*
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+**/Network Trash Folder/
+**/Temporary Items/
+.apdisk
+.directory
+
+# Linux file backups
+*~
+
+# IDE
+*.sublime-*
+.vscode
+.vscodeignore
+*.code-workspace
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# --- uv / virtualenvs -----------------------------------------------------
+.venv/
+venv/
+env/
+
+# uv.lock is committed — it is the reproducible lockfile.
+
+# --- tooling --------------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# --- editors / OS ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- project-specific -----------------------------------------------------
+# Ad-hoc conversion outputs — commit sample inputs under example_input/,
+# but not generated IFCs.
+*.ifc
+!example_input/**/*.ifc

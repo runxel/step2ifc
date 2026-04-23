@@ -1,0 +1,15 @@
+[project]
+name = "step2ifc"
+version = "0.1.0"
+description = "Convert STEP files to IFC format without unnecessary geometry conversions (like triangulation)."
+readme = "README.md"
+authors = [{ name = "Lucas Becker", email = "runxel@users.noreply.github.com" }]
+requires-python = ">=3.13"
+dependencies = ["ifcopenshell>=0.8.5", "steputils>=0.1"]
+
+[project.scripts]
+step2ifc = "step2ifc:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
